@@ -1,0 +1,18 @@
+{
+  "ring_center_distance_nm": 25.0,
+  "ring_azimuth_degrees": [
+    76.21090608094633,
+    76.21090607319314
+  ],
+  "bright_state_basis": "aligned_eigenstates",
+  "core_radius_nm": 6.75,
+  "shell_thickness_nm": 1.125,
+  "sphere_center_nm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dipole_debye": 4.481,
+  "silica_refractive_index": 1.45,
+  "site_energy_cm_inv": 12145.0
+}
