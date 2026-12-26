@@ -115,7 +115,7 @@ For either nonzero vector $\mathbf{v}=(X,Y,Z)^{\mathrm{T}}$, Lee's `C2S` compute
 $$
 R=\sqrt{X^2+Y^2+Z^2},\qquad
 \theta=\arccos(Z/R),\qquad
-\phi=\operatorname{atan2}(Y,X).
+\phi=\mathrm{atan2}(Y,X).
 $$
 
 The polar angle $\theta$ is measured from $+z$ and the azimuth $\phi$ from $+x$ toward $+y$. These angles locate the point and determine its local axes. To express a dipole or field in those axes, `VecTrans` uses the following matrix. Its columns are the local unit vectors $\hat{\mathbf{e}}_ r$, $\hat{\mathbf{e}}_ \theta$ and $\hat{\mathbf{e}}_ \phi$ expressed in Cartesian coordinates.
