@@ -7,7 +7,7 @@ function R = site_response(m,L)
 %   1. G0 and Gsc are 108 x 108 spatial response matrices (1/m).
 %   2. V0 and Vs are 36 x 36 complex dipole projections (eV).
 %   3. Their real and imaginary parts enter H (eV) and Gamma (1/fs).
-% All tensors are evaluated at the same bright-exciton frequency omega_*.
+% All tensors are evaluated at the same bright-exciton frequency omega_B.
 
 % 1. Translate lab points to the sphere origin. Transpose 36 rows into
 % 36 columns and convert nm to m. This exterior solution requires every
@@ -50,7 +50,7 @@ assert(all(R.reciprocity<1e-8),'Green tensor reciprocity failed.')
 R.G0 = (G0+G0.')/2; R.Gsc = (Gsc+Gsc.')/2;
 
 % 2. Project the tensor at both ends. In SI units, for q = 0 or sc,
-%   Vq(i,j) = (omega_*^2 / (eps0*c^2)) mu_i^T Gq(r_i,r_j) mu_j.
+%   Vq(i,j) = (omega_B^2 / (eps0*c^2)) mu_i^T Gq(r_i,r_j) mu_j.
 % This is the field of source j dotted into the dipole of receiver i.
 % Here mu_j = m.mu * u_j. m.pref = k0^2 * m.mu^2 / (eps0 * joule_per_eV)
 % also converts the projected energy from joules to eV. For instance,

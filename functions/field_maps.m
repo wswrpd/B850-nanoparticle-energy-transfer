@@ -2,7 +2,7 @@ function F = field_maps(m,L)
 % Spatial maps from initial donor amplitudes, independent of propagation.
 % Keep each weighted dipole signed. Squaring first would lose interference.
 
-% These are frequency-domain fields at omega_* for two fixed source
+% These are frequency-domain fields at omega_B for two fixed source
 % patterns. A pixel is an observation point, independent of any particular
 % acceptor transition dipole. The plotted contrast is dimensionless.
 F.x_nm = linspace(-18.5,18.5,181);

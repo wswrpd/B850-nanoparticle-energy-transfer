@@ -66,7 +66,7 @@ for ring = 1:2
         % when selecting the frequency at which G and Au are evaluated.
         % E(b) are energy shifts in eV. Weight them by transition
         % strength and add the common site energy converted from cm^-1.
-        % m.E = hbar*omega_* is shared by both polarizations.
+        % m.E = hbar*omega_B is shared by both polarizations.
         m.E = p.site_energy_cm_inv*1.2398419843320026e-4 + ...
               dot(E(b),strength(b))/sum(strength(b));
     else

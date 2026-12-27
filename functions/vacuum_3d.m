@@ -7,7 +7,7 @@ function value = vacuum_3d(target,source,dipole,k)
 % The Mie waves use OD and OA. The vacuum solution is translationally
 % invariant and depends on DA = OA - OD. Subtract Cartesian positions
 % first. Subtracting their spherical angles would give a different frame.
-% The position arguments are in meters and k = omega_*/c in 1/m.
+% The position arguments are in meters and k = omega_B/c in 1/m.
 % dipole is a dimensionless Cartesian direction or basis vector.
 delta = target-source;
 if all(delta==0)
